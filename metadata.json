@@ -1,0 +1,6 @@
+{
+  "name": "StockPulse OS",
+  "description": "Next-gen autonomous supply chain and inventory intelligence platform with optical camera scanner, demand forecasting, multi-warehouse routing, and Gemini copilot.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
